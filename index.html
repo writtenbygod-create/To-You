@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5edff">
+  <title>A Little Surprise for Sria ❤️</title>
+  <style>
+    :root {
+      --lavender: #9874b9;
+      --deep: #80609e;
+      --soft: #a48abb;
+      --ink: #72568d;
+      --paper: #fffdfd;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(145deg, #ffffff 8%, #f7f1ff 56%, #eadcff 100%);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      overflow-x: hidden;
+    }
+    .glow {
+      position: fixed;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      filter: blur(55px);
+      opacity: .35;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .glow.one { background: #ddc4f5; top: -90px; left: -100px; }
+    .glow.two { background: #e8d7ff; bottom: -100px; right: -90px; }
+    .site {
+      width: 100%;
+      max-width: 540px;
+      min-height: 590px;
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .page {
+      width: 100%;
+      padding: 48px 24px;
+      text-align: center;
+      animation: fadeIn .75s ease both;
+    }
+    .hidden { display: none !important; }
+    .eyebrow {
+      color: var(--soft);
+      font: 600 10px/1.5 Arial, sans-serif;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+    .envelope-icon {
+      font-size: 48px;
+      margin-bottom: 20px;
+      filter: drop-shadow(0 5px 8px #b89bd455);
+    }
+    .question {
+      color: var(--deep);
+      font-size: clamp(29px, 7vw, 38px);
+      font-weight: normal;
+      line-height: 1.35;
+      margin: 24px 0 12px;
+    }
+    .sub {
+      color: #a18bb5;
+      font-size: 14px;
+      line-height: 1.8;
+      margin: 10px 0 32px;
+    }
+    .button {
+      display: inline-block;
+      border: 0;
+      border-radius: 40px;
+      padding: 16px 27px;
+      background: var(--lavender);
+      color: white;
+      cursor: pointer;
+      font: 600 11px Arial, sans-serif;
+      letter-spacing: 1.5px;
+      box-shadow: 0 8px 22px #b99dd466;
+      transition: transform .2s, background .2s;
+    }
+    .button:hover { background: #805da2; transform: translateY(-2px); }
+    .button:focus-visible, .music-button:focus-visible {
+      outline: 3px solid #c5a5e4;
+      outline-offset: 4px;
+    }
+    .tiny-note {
+      color: #b49acb;
+      font: 10px Arial, sans-serif;
+      letter-spacing: 2px;
+      margin-top: 38px;
+    }
+    .music-button {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 5;
+      border: 1px solid #e4d5f1;
+      border-radius: 30px;
+      background: #ffffffdf;
+      color: #8866a7;
+      padding: 11px 15px;
+      font: 600 10px Arial, sans-serif;
+      letter-spacing: 1px;
+      cursor: pointer;
+      box-shadow: 0 4px 16px #a88ab522;
+    }
+    .music-button:disabled { opacity: .55; cursor: default; }
+    .heart {
+      color: #b18bd1;
+      font-size: 34px;
+      margin-bottom: 13px;
+      animation: heartbeat 1.8s ease-in-out infinite;
+    }
+    .hello {
+      color: #8863aa;
+      font-size: clamp(42px, 10vw, 54px);
+      font-weight: normal;
+      margin: 18px 0 8px;
+      line-height: 1.15;
+    }
+    .letter-sub {
+      color: #aa8cbd;
+      font-style: italic;
+      font-size: 14px;
+      margin: 0 0 25px;
+    }
+    .letter {
+      width: 100%;
+      padding: 25px 23px;
+      border: 1px solid #eadcf7;
+      border-radius: 16px;
+      background: #ffffffeb;
+      box-shadow: 0 12px 34px #b99ad52b;
+      color: #78658a;
+      text-align: left;
+      font-size: 14px;
+      line-height: 1.9;
+    }
+    .letter p { margin: 0 0 15px; }
+    .letter p:last-child { margin-bottom: 0; }
+    .signoff { color: #9876b6; font-style: italic; }
+    .bottom-heart { color: #b18bd1; margin-top: 22px; font-size: 18px; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.12); }
+    }
+    @media (max-width: 420px) {
+      body { padding: 12px; }
+      .page { padding: 38px 15px; }
+      .letter { padding: 21px 18px; font-size: 13.5px; }
+      .site { min-height: 570px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="glow one"></div>
+  <div class="glow two"></div>
+
+  <main class="site">
+    <!-- PAGE 1: THE MYSTERY -->
+    <section class="page" id="page1">
+      <div class="envelope-icon" aria-hidden="true">💌</div>
+      <div class="eyebrow">A LITTLE SURPRISE FOR YOU</div>
+      <h1 class="question">Do you want to<br>know who I am? ♡</h1>
+      <p class="sub">I have something special to tell you...</p>
+      <button class="button" id="revealButton" type="button">
+        YES, I WANT TO KNOW ♡
+      </button>
+      <div class="tiny-note">MADE WITH LOVE ♡</div>
+    </section>
+
+    <!-- PAGE 2: THE REVEAL AND LETTER -->
+    <section class="page hidden" id="page2">
+      <div class="heart" aria-hidden="true">♡</div>
+      <div class="eyebrow">A MESSAGE FROM MY HEART</div>
+      <h1 class="hello">Hiii Sria ❤️</h1>
+      <p class="letter-sub">There is something I want to tell you...</p>
+
+      <article class="letter">
+        <p><strong>Hiii Sria! ❤️</strong></p>
+
+        <p>I don't know how to begin, but there is something special
+        I have been wanting to tell you.</p>
+
+        <p>Sometimes, God brings someone into our lives for a beautiful
+        reason. I believe that choosing the right person to share our
+        life with is something truly special.</p>
+
+        <p>I don't want to rush anything. I just want to share my heart
+        with you honestly and genuinely, with Jesus at the centre of
+        everything.</p>
+
+        <p>I would love to get to know you more, share little moments,
+        grow together in faith, and see what beautiful plans God has
+        for us.</p>
+
+        <p>Take your time, read this with a smile, and remember that
+        this message comes from a heart that truly wishes to build
+        something meaningful. ❤️</p>
+
+        <p class="signoff">With love,<br>
+        Someone who has something special to tell you. ♡</p>
+      </article>
+      <div class="bottom-heart">♡ &nbsp; ♡ &nbsp; ♡</div>
+    </section>
+  </main>
+
+  <!-- Keep one audio element outside both pages so music continues. -->
+  <audio id="backgroundMusic" src="assets/background-music.wav"
+         preload="auto" loop></audio>
+  <button class="music-button" id="musicButton" type="button"
+          aria-label="Turn background music on or off">
+    ♫ MUSIC OFF
+  </button>
+
+  <script>
+    const page1 = document.getElementById("page1");
+    const page2 = document.getElementById("page2");
+    const revealButton = document.getElementById("revealButton");
+    const music = document.getElementById("backgroundMusic");
+    const musicButton = document.getElementById("musicButton");
+
+    music.volume = 0.22;
+
+    async function startMusic() {
+      try {
+        await music.play();
+        musicButton.textContent = "♫ MUSIC ON";
+      } catch (error) {
+        musicButton.textContent = "♫ TAP FOR MUSIC";
+      }
+    }
+
+    revealButton.addEventListener("click", async () => {
+      // Start music from this user interaction; it continues on page 2.
+      await startMusic();
+      page1.classList.add("hidden");
+      page2.classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    musicButton.addEventListener("click", async () => {
+      if (music.paused) {
+        await startMusic();
+      } else {
+        music.pause();
+        musicButton.textContent = "♫ MUSIC OFF";
+      }
+    });
+  </script>
+</body>
+</html>
